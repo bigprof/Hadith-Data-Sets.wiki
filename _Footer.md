@@ -1,0 +1,1 @@
+Example wiki managed via a git repo
