@@ -1,2 +1,2 @@
-* [Home](/bigprof/Hadith-Data-Sets/wiki)
-  * Example subpage
+* [Home](./)
+  * [Example subpage](Hadith-data-sets-documentation)
