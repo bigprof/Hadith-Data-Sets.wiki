@@ -1,5 +1,5 @@
 # Table of Contents
-[[Wiki Style Guide]]
+[[Home]]
 
 ## Developer's Guide
 <details><summary>The Application Framework</summary>
