@@ -1,1 +1,2 @@
-Custom sidebar example
+* Home
+  * Example subpage
